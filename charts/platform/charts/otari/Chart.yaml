@@ -3,7 +3,7 @@ name: otari
 description: Otari AI gateway (keys, rate limits, wallet billing on Lago, model routing)
 type: application
 version: 0.1.0
-appVersion: "0.51.0"
+appVersion: "0.58.0"
 
 keywords:
   - ai

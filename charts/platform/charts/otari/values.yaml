@@ -22,7 +22,7 @@ app:
     # Built from otari/Dockerfile in platform.publicai.co: mzdotai/otari with the Public AI
     # overlay (otari_publicai) copied in and OTARI_BOOTSTRAP set. Nothing publishes it yet.
     repository: ghcr.io/forpublicai/platform.publicai.co/otari
-    tag: "0.51.0"
+    tag: "0.58.0"
     pullPolicy: IfNotPresent
   # Rate limits and the overlay's wallet holds both live in Redis, so replicas share them.
   replicas: 2
